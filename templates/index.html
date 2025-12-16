@@ -1,0 +1,24 @@
+<!--  debug用のコードです。フロント担当の方はこのフォルダを消しても構いません。-->
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>サイトマップ</title>
+  <style>body{font-family:Inter,system-ui,Arial;margin:28px;background:#f7fafc;color:#102a43}a{color:#0b5cff}</style>
+</head>
+<body>
+  <main style="max-width:800px;margin:48px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,0.06)">
+	<h1>サイトマップ</h1>
+	<p>このサイトの主要なページ:</p>
+	<ul>
+	  <li><a href="{{ url_for('admin') }}">管理パネル（データ一覧 / 問題作成など）</a></li>
+	  <li><a href="{{ url_for('quiz_play', category_id=1) }}">クイズ再生（カテゴリ 1 を開く）</a></li>
+	  <li><a href="{{ url_for('quiz_new') }}">新しい問題作成フォーム</a></li>
+	  <li><a href="{{ url_for('user_new') }}">新しいユーザー作成フォーム</a></li>
+	</ul>
+	<p class="muted">管理用の詳細一覧は管理パネルをご利用ください。</p>
+  </main>
+  </body>
+</html>
